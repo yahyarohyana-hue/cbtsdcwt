@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Ruang Latih TKA Kelas 6 SD</title>
+<meta name="claude:search" content="Aplikasi latihan soal CBT (computer based test) TKA untuk kelas 6 SD/MI dengan mapel Matematika dan Bahasa Indonesia, 20 paket, nilai otomatis, pembahasan, dan dashboard guru. Mirip Ruang Latihan TKA."><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fffdf0;--card:#fff;--tx:#1f3d1f;--g:#1e7a2e;--y:#ffe21f;--bd:#cfe8c4;--mut:#5b6b5b;--bad:#d33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#13200f;--card:#1c2e18;--tx:#eef7e6;--g:#6fd67f;--y:#c9a800;--bd:#35512d;--mut:#a5b8a0;--bad:#ff7a7a}}
+:root[data-theme=dark]{--bg:#13200f;--card:#1c2e18;--tx:#eef7e6;--g:#6fd67f;--y:#c9a800;--bd:#35512d;--mut:#a5b8a0;--bad:#ff7a7a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 "Baloo 2",system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:14px}
+h1,h2,h3{margin:.3em 0}h1{font-size:1.6rem;text-align:center}
+.hl{background:var(--y);color:#1f3d1f;padding:2px 12px;border-radius:12px;display:inline-block}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:18px;padding:14px;margin:10px 0}
+button{font:inherit;font-weight:700;border:0;border-radius:14px;padding:10px 16px;background:var(--g);color:#fff;cursor:pointer}
+:root:not([data-theme=light]) button{color:#10200c}
+button.s{background:var(--y);color:#1f3d1f}button.o{background:transparent;border:2px solid var(--g);color:var(--g)}
+button.w{width:100%;margin:5px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}
+.chips{display:flex;gap:8px;margin:8px 0}.chip{flex:1;text-align:center;background:var(--g);color:#fff;border-radius:40px 24px 40px 24px;padding:10px 6px;font-weight:800;font-size:1.15rem;line-height:1.1;box-shadow:3px 3px 0 var(--y)}
+:root:not([data-theme=light]) .chip{color:#10200c}
+input,select{font:inherit;width:100%;padding:10px;border-radius:12px;border:2px solid var(--bd);background:var(--card);color:var(--tx);margin:4px 0}
+.pk{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.pk button{padding:10px 0}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--tx);border:2px solid var(--bd);margin:6px 0;font-weight:500}
+:root:not([data-theme=light]) .opt{color:var(--tx)}
+.opt.on{border-color:var(--g);background:var(--y);color:#1f3d1f!important;font-weight:700}
+.opt.ok{border-color:#2a9d3a;background:#d8f5d8;color:#124a12!important}.opt.no{border-color:var(--bad);background:#fde0e0;color:#7a1414!important}
+.nav{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.nav button{padding:6px 0;background:var(--card);color:var(--tx)!important;border:2px solid var(--bd)}
+.nav .d{background:var(--g);color:#fff!important}.nav .c{outline:3px solid var(--y)}
+.top{display:flex;justify-content:space-between;font-weight:800;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:6px 0;z-index:5}
+.big{font-size:3.2rem;text-align:center;font-weight:800;color:var(--g)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:6px;border-bottom:1px solid var(--bd);text-align:left}
+.sc{overflow-x:auto}.mut{color:var(--mut);font-size:.9rem}.kt{display:inline-block;width:48%;border:2px dashed var(--g);border-radius:12px;padding:8px;margin:1%;vertical-align:top}
+@media print{button,.top,.np{display:none!important}}
+</style></head><body><main id="app"></main>
+<script>
+const app=document.getElementById('app'),E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DB={g:[],r:[]};try{DB=JSON.parse(localStorage.getItem('rl')||'')||DB}catch(e){}
+const save=()=>{try{localStorage.setItem('rl',JSON.stringify(DB))}catch(e){}};
+let S={v:'home'},T;
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const BI=`Sinonim kata "gigih" adalah ...|tekun|malas|ragu|lemah|Gigih berarti tekun dan pantang menyerah.
+Antonim kata "hemat" adalah ...|boros|irit|cermat|rajin|Lawan hemat adalah boros.
+Kata baku yang benar adalah ...|analisis|analisa|anilisis|analises|Bentuk baku: analisis.
+Kata baku yang benar adalah ...|risiko|resiko|resikho|risiqo|Bentuk baku: risiko.
+Kata baku yang benar adalah ...|apotek|apotik|apoteck|aphotek|Bentuk baku: apotek.
+Kata baku yang benar adalah ...|nasihat|nasehat|nasiat|nasihad|Bentuk baku: nasihat.
+Kata baku yang benar adalah ...|izin|ijin|ijzin|idzin|Bentuk baku: izin.
+Kata baku yang benar adalah ...|praktik|praktek|praktikk|prakthik|Bentuk baku: praktik.
+Sinonim kata "indah" adalah ...|elok|buruk|kusam|biasa|Indah bersinonim dengan elok.
+Antonim kata "rajin" adalah ...|malas|tekun|giat|ulet|Lawan rajin adalah malas.
+Peribahasa "ringan tangan" berarti ...|suka menolong|suka mencuri|suka berkelahi|suka bermalas-malasan|Ringan tangan: suka menolong.
+Peribahasa "panjang tangan" berarti ...|suka mencuri|suka menolong|tangannya panjang|rajin bekerja|Panjang tangan: suka mencuri.
+Peribahasa "besar kepala" berarti ...|sombong|pintar|sakit kepala|berani|Besar kepala: sombong.
+Peribahasa "air beriak tanda tak dalam" bermakna ...|orang yang banyak bicara biasanya kurang ilmu|air yang dalam tidak beriak|orang pandai selalu diam|air sungai selalu tenang|Maknanya: orang yang banyak bicara biasanya kurang berilmu.
+Imbuhan pada kata "terjatuh" adalah ...|ter-|me-|di-|ke-|Awalan pada terjatuh adalah ter-.
+Kata "indah" termasuk jenis kata ...|sifat|benda|kerja|keterangan|Indah menyatakan sifat.
+Kata "berlari" termasuk jenis kata ...|kerja|benda|sifat|bilangan|Berlari menyatakan perbuatan.
+Penulisan kalimat yang tepat adalah ...|Ibu membeli sayur, buah, dan ikan.|Ibu membeli sayur buah dan ikan.|ibu membeli sayur, buah, dan ikan|Ibu, membeli sayur buah, dan ikan.|Kalimat diawali huruf kapital dan rincian dipisah koma.
+Penulisan "di" sebagai kata depan yang benar adalah ...|Ia pergi ke pasar di pagi hari.|Ia dipergi ke pasar.|Buku itu dibawah meja.|Ia disana sendirian.|Kata depan di ditulis terpisah dari kata yang mengikutinya.
+"Hatinya batu" termasuk majas ...|metafora|hiperbola|personifikasi|ironi|Metafora membandingkan langsung tanpa kata seperti/bagai.
+"Angin berbisik di telingaku" termasuk majas ...|personifikasi|metafora|hiperbola|simile|Benda mati diberi sifat manusia.
+Tanda baca yang tepat di akhir kalimat tanya adalah ...|tanda tanya (?)|tanda seru (!)|titik (.)|koma (,)|Kalimat tanya diakhiri tanda tanya.
+Kata "kupu-kupu" termasuk kata ...|ulang|majemuk|dasar|turunan|Kupu-kupu adalah kata ulang.
+Kata "rumah sakit" termasuk kata ...|majemuk|ulang|turunan|depan|Dua kata digabung membentuk makna baru.
+Kalimat yang efektif adalah ...|Dia pulang karena lelah.|Dia pulang disebabkan karena lelah.|Dia pulang daripada lelah.|Dia pulang adalah lelah.|Kalimat efektif tidak berlebihan kata.
+Sinonim kata "pandai" adalah ...|cerdas|bodoh|lambat|ragu|Pandai bersinonim dengan cerdas.
+Antonim kata "maju" adalah ...|mundur|cepat|jalan|terus|Lawan maju adalah mundur.
+Kalimat utama sebuah paragraf berisi ...|gagasan pokok|contoh|penjelasan tambahan|kesimpulan akhir|Kalimat utama memuat gagasan pokok paragraf.
+Kata dasar dari "pemain" adalah ...|main|pemain|pe|ain|Pemain = pe- + main.
+Antonim kata "ramai" adalah ...|sepi|riuh|padat|gaduh|Lawan ramai adalah sepi.
+Sinonim kata "cermat" adalah ...|teliti|ceroboh|lamban|santai|Cermat bersinonim dengan teliti.
+Antonim kata "tajam" adalah ...|tumpul|runcing|lancip|tipis|Lawan tajam adalah tumpul.
+Peribahasa "sambil menyelam minum air" bermakna ...|mengerjakan dua hal sekaligus|menyelam di air|haus saat berenang|bekerja sambil istirahat|Satu perbuatan, dua tujuan tercapai.
+Peribahasa "berat sama dipikul, ringan sama dijinjing" bermakna ...|bergotong royong|bekerja sendiri|membawa barang berat|saling menyalahkan|Kerja sama dalam suka dan duka.
+Kata baku yang benar adalah ...|kualitas|kwalitas|kualite|kwaliteit|Bentuk baku: kualitas.
+Kata baku yang benar adalah ...|objek|obyek|ubjek|obejk|Bentuk baku: objek.
+Penulisan nama tempat yang benar adalah ...|Bandung, Jawa Barat|bandung, jawa barat|Bandung, jawa Barat|bandung, Jawa barat|Nama tempat diawali huruf kapital.
+Kata ganti orang pertama jamak adalah ...|kami|dia|kamu|mereka|Kami/kita adalah kata ganti orang pertama jamak.
+Kalimat pasif ditandai awalan ...|di-|me-|ber-|se-|Awalan di- menandai kalimat pasif.
+Sinonim kata "pulang" adalah ...|kembali|berangkat|pergi|singgah|Pulang bersinonim dengan kembali.`.split('\n').map(l=>l.split('|'));
+function gen(m,p){const r=rng(p*977+(m=='mtk'?7:19)),ri=(a,b)=>a+Math.floor(r()*(b-a+1)),sh=a=>a.map(x=>[r(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const mk=(q,ans,e,u='')=>{let d=[];for(const k of sh([1,-1,10,-10,2,5,-5,100,-2,20])){const v=ans+k;if(v>0&&v!=ans&&!d.includes(v))d.push(v);if(d.length==3)break}
+  const o=sh([ans,...d]);return{q,o:o.map(x=>x.toLocaleString('id-ID')+u),a:o.indexOf(ans),e}};
+ if(m=='bi'){const st=(p*3)%BI.length;return Array.from({length:15},(_,i)=>{const b=BI[(st+i*7)%BI.length],o=sh(b.slice(1,5));return{q:b[0],o,a:o.indexOf(b[1]),e:b[5]}})}
+ const K=[()=>{let a=ri(120,900),b=ri(100,800),c=ri(50,300);return mk(`Hasil dari ${a} + ${b} − ${c} adalah ...`,a+b-c,`${a}+${b}=${a+b}, lalu −${c} = ${a+b-c}.`)},
+ ()=>{let a=ri(12,48),b=ri(11,35);return mk(`Hasil dari ${a} × ${b} adalah ...`,a*b,`${a}×${b}=${a*b}.`)},
+ ()=>{let a=ri(8,30),b=ri(5,20);return mk(`Persegi panjang berukuran ${a} cm × ${b} cm. Luasnya adalah ... cm²`,a*b,`Luas = p × l = ${a*b}.`)},
+ ()=>{let [a,b]=sh([[4,6],[6,8],[12,18],[8,12],[10,15],[9,12]])[0],g=(x,y)=>y?g(y,x%y):x;return mk(`KPK dari ${a} dan ${b} adalah ...`,a*b/g(a,b),`KPK = (${a}×${b}) ÷ FPB = ${a*b/g(a,b)}.`)},
+ ()=>{let [a,b]=sh([[24,36],[18,30],[48,72],[20,45],[36,60]])[0],g=(x,y)=>y?g(y,x%y):x;return mk(`FPB dari ${a} dan ${b} adalah ...`,g(a,b),`Faktor persekutuan terbesar = ${g(a,b)}.`)},
+ ()=>{let m=ri(60,90),a=m-ri(2,8),b=m+ri(1,6),c=m-ri(1,5),d=4*m-a-b-c;return mk(`Nilai ulangan Ani: ${a}, ${b}, ${c}, ${d}. Rata-ratanya adalah ...`,m,`Jumlah = ${4*m}, dibagi 4 = ${m}.`)},
+ ()=>{let x=sh([10,20,25,50,15])[0],n=ri(2,20)*20;return mk(`${x}% dari ${n} adalah ...`,x*n/100,`${x}/100 × ${n} = ${x*n/100}.`)},
+ ()=>{let v=ri(8,16)*5,t=ri(2,5);return mk(`Mobil melaju ${v} km/jam selama ${t} jam. Jarak yang ditempuh adalah ... km`,v*t,`Jarak = kecepatan × waktu = ${v*t}.`)},
+ ()=>{let s=ri(3,12);return mk(`Volume kubus dengan panjang rusuk ${s} cm adalah ... cm³`,s**3,`V = s×s×s = ${s**3}.`)},
+ ()=>{let s=ri(6,40);return mk(`Keliling persegi dengan sisi ${s} cm adalah ... cm`,4*s,`K = 4 × s = ${4*s}.`)},
+ ()=>{let n=ri(2,12)*4,a=sh([1,3])[0];return mk(`${a}/4 dari ${n} adalah ...`,a*n/4,`${n}÷4×${a} = ${a*n/4}.`)},
+ ()=>{let a=ri(2,4),b=a+ri(1,3),k=ri(5,15);return mk(`Perbandingan kelereng Adi dan Budi ${a} : ${b}. Jumlah seluruhnya ${(a+b)*k}. Kelereng Adi ada ... butir`,a*k,`Satu bagian = ${k}, Adi = ${a}×${k}.`)},
+ ()=>{let a=ri(20,90),b=ri(3,9),c=ri(4,9),d=ri(5,19);return mk(`Hasil dari ${a} + ${b} × ${c} − ${d} adalah ...`,a+b*c-d,`Kali dulu: ${b*c}; ${a}+${b*c}−${d} = ${a+b*c-d}.`)},
+ ()=>{let h=ri(3,9)*500,n=ri(2,6),by=Math.ceil(h*n/10000)*10000;return mk(`Ibu membeli ${n} buku @Rp${h.toLocaleString('id-ID')} dan membayar Rp${by.toLocaleString('id-ID')}. Uang kembaliannya Rp ...`,by-h*n,`Total ${h*n}; kembalian ${by-h*n}.`)},
+ ()=>{let d=7*ri(2,10);return mk(`Keliling lingkaran berdiameter ${d} cm (π = 22/7) adalah ... cm`,22*d/7,`K = π × d = 22/7 × ${d} = ${22*d/7}.`)}];
+ return Array.from({length:15},(_,i)=>K[(i+p)%15]())}
+function go(v,x){Object.assign(S,x||{});S.v=v;clearInterval(T);R();scrollTo(0,0)}
+const hdr=`<h1><span class="hl">RUANG LATIH TKA</span></h1><h2 style="text-align:center"><span class="hl">KELAS 6 SD</span></h2><p class="mut" style="text-align:center">Soal mengacu pada kerangka asesmen TKA SD/MI</p><div class="chips"><div class="chip">600<br>SOAL</div><div class="chip">20<br>PAKET</div><div class="chip">2<br>MAPEL</div></div>`;
+const V={
+home:()=>hdr+`<div class="card"><h3>Pilih peran</h3><button class="w" onclick="go('siswa')">🎒 Untuk Siswa</button><button class="w s" onclick="go('guru')">👩‍🏫 Untuk Guru</button></div><p class="mut" style="text-align:center">Nilai otomatis • Kunci &amp; pembahasan • Hasil PDF</p>`,
+siswa:()=>hdr+`<div class="card"><h3>Login / Belajar Mandiri</h3><select id="gs" onchange="S.gi=this.value;R()"><option value="">Belajar mandiri (tanpa kelompok)</option>${DB.g.map((g,i)=>`<option value="${i}" ${S.gi==i?'selected':''}>${E(g.n)}</option>`).join('')}</select>${S.gi!==undefined&&S.gi!==''&&DB.g[S.gi]?`<select id="nm">${DB.g[S.gi].s.map(s=>`<option>${E(s)}</option>`).join('')}</select>`:`<input id="nm" placeholder="Nama kamu" value="${E(S.nm||'')}">`}<button class="w" onclick="S.nm=document.getElementById('nm').value.trim();S.nm?go('mapel'):alert('Isi nama dulu ya')">Masuk</button><button class="o w" onclick="go('home')">Kembali</button></div>`,
+mapel:()=>`<h2>Halo, ${E(S.nm)}! 👋</h2><div class="card"><h3>Pilih mapel</h3><button class="w ${S.m=='mtk'?'':'o'}" onclick="S.m='mtk';R()">➗ Matematika</button><button class="w ${S.m=='bi'?'':'o'}" onclick="S.m='bi';R()">📖 Bahasa Indonesia</button></div>${S.m?`<div class="card"><h3>Pilih paket (15 soal, 30 menit)</h3><div class="pk">${Array.from({length:20},(_,i)=>{const d=DB.r.find(x=>x.who==S.nm&&x.m==S.m&&x.p==i+1);return`<button class="${d?'s':''}" onclick="start(${i+1})">${i+1}</button>`}).join('')}</div><p class="mut">Paket kuning = sudah dikerjakan.</p></div>`:''}<button class="o w" onclick="go('siswa')">Keluar</button>`,
+ujian:()=>{const q=S.q[S.i];return`<div class="top"><span>${S.m=='mtk'?'Matematika':'B. Indonesia'} • Paket ${S.p}</span><span id="tm">⏱</span></div><div class="card"><b>Soal ${S.i+1} / ${S.q.length}</b><p style="font-size:1.1rem">${E(q.q)}</p>${q.o.map((o,j)=>`<button class="opt ${S.ans[S.i]===j?'on':''}" onclick="S.ans[S.i]=${j};R()">${'ABCD'[j]}. ${E(o)}</button>`).join('')}</div><div class="row"><button class="o" ${S.i?'':'disabled'} onclick="S.i--;R()">← Sebelumnya</button>${S.i<S.q.length-1?`<button onclick="S.i++;R()">Berikutnya →</button>`:`<button class="s" onclick="fin()">Selesai ✓</button>`}</div><div class="card"><div class="nav">${S.q.map((_,i)=>`<button class="${S.ans[i]!==undefined?'d':''} ${i==S.i?'c':''}" onclick="S.i=${i};R()">${i+1}</button>`).join('')}</div><button class="s w" onclick="if(confirm('Kumpulkan jawaban sekarang?'))fin()">Kumpulkan</button></div>`},
+hasil:()=>{const q=S.q,b=q.filter((x,i)=>S.ans[i]===x.a).length,n=Math.round(b/q.length*100);return`<div class="card"><h2 style="text-align:center">Hasil ${E(S.nm)}</h2><div class="big">${n}</div><p style="text-align:center">Benar ${b} • Salah ${q.length-b-q.filter((x,i)=>S.ans[i]===undefined).length} • Kosong ${q.filter((x,i)=>S.ans[i]===undefined).length}</p><div class="row np"><button onclick="go('mapel')">Paket lain</button><button class="o" onclick="start(${S.p})">Ulangi</button></div><p class="mut np">Simpan PDF: gunakan Export → PDF pada halaman artifact.</p></div><h3>Kunci &amp; Pembahasan</h3>${q.map((x,i)=>`<div class="card"><b>${i+1}. ${E(x.q)}</b>${x.o.map((o,j)=>`<div class="opt ${j==x.a?'ok':S.ans[i]===j?'no':''}">${'ABCD'[j]}. ${E(o)}${j==S.ans[i]?' ← jawabanmu':''}</div>`).join('')}<p class="mut">💡 ${E(x.e)}</p></div>`).join('')}`},
+guru:()=>`<h1><span class="hl">Dashboard Guru</span></h1><div class="card"><h3>Buat kelompok</h3><div class="row"><input id="gn" placeholder="mis. Kelas 6A"><button onclick="addG()">Tambah</button></div></div>${DB.g.map((g,i)=>`<div class="card"><h3>${E(g.n)} <span class="mut">(${g.s.length} siswa)</span></h3><div class="row np"><input id="s${i}" placeholder="Nama siswa"><button onclick="addS(${i})">+ Siswa</button></div><p>${g.s.map(E).join(', ')||'<span class="mut">Belum ada siswa</span>'}</p><button class="o" onclick="go('kartu',{ki:${i}})">🖨 Kartu login</button> <button class="o" onclick="if(confirm('Hapus kelompok?')){DB.g.splice(${i},1);save();R()}">Hapus</button></div>`).join('')}<div class="card"><h3>Pantau nilai siswa</h3>${DB.r.length?`<div class="sc"><table><tr><th>Nama</th><th>Kelompok</th><th>Mapel</th><th>Paket</th><th>Nilai</th></tr>${DB.r.slice().reverse().map(r=>`<tr><td>${E(r.who)}</td><td>${E(r.g||'-')}</td><td>${r.m=='mtk'?'MTK':'BIN'}</td><td>${r.p}</td><td><b>${r.n}</b></td></tr>`).join('')}</table></div>`:'<p class="mut">Belum ada hasil.</p>'}</div><p class="mut">Data tersimpan di perangkat ini saja.</p><button class="o w" onclick="go('home')">Kembali</button>`,
+kartu:()=>{const g=DB.g[S.ki];return`<h2>Kartu Login ${E(g.n)}</h2><p class="mut np">Cetak: gunakan Export → PDF pada halaman artifact.</p>${g.s.map((s,i)=>`<div class="kt"><b>${E(s)}</b><br>Kelompok: ${E(g.n)}<br>Kode: ${(g.n[0]||'K').toUpperCase()}${String(i+1).padStart(3,'0')}<br><small>Buka ruang latih → Untuk Siswa → pilih kelompok &amp; nama</small></div>`).join('')}<button class="o w np" onclick="go('guru')">Kembali</button>`}};
+function R(){app.innerHTML=V[S.v]();if(S.v=='ujian')tick()}
+function tick(){clearInterval(T);const f=()=>{const e=document.getElementById('tm');if(!e)return;const s=Math.max(0,Math.round((S.end-Date.now())/1000));e.textContent='⏱ '+String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(!s){clearInterval(T);fin()}};f();T=setInterval(f,1000)}
+function start(p){S.p=p;S.q=gen(S.m,p);S.ans=[];S.i=0;S.end=Date.now()+1800000;go('ujian')}
+function fin(){clearInterval(T);const b=S.q.filter((x,i)=>S.ans[i]===x.a).length,n=Math.round(b/S.q.length*100);DB.r.push({who:S.nm,g:S.gi!==undefined&&S.gi!==''&&DB.g[S.gi]?DB.g[S.gi].n:'',m:S.m,p:S.p,n});save();go('hasil')}
+function addG(){const v=document.getElementById('gn').value.trim();if(v){DB.g.push({n:v,s:[]});save();R()}}
+function addS(i){const v=document.getElementById('s'+i).value.trim();if(v){DB.g[i].s.push(v);save();R()}}
+R();
+</script></body></html>
